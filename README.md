@@ -23,7 +23,7 @@ This is a DLL mod for `Slay the Spire 2` that replaces selected dialogue voices 
 - Original author: Ju Hwijung
 - License: MIT License
 
-- animalese-generator-master: bundled local source containing Animalese-style WAV generation logic and sounds
+- animalese-generator-master: https://github.com/equalo-official/animalese-generator
 - Original author: equalo-official
 - License: MIT License
 
@@ -50,6 +50,6 @@ This is a DLL mod for `Slay the Spire 2` that replaces selected dialogue voices 
 - 원저작자: Ju Hwijung
 - 라이선스: MIT License
 
-- animalese-generator-master: Animalese 스타일 WAV 생성 로직과 음원을 포함한 로컬 번들 소스
+- animalese-generator-master: https://github.com/equalo-official/animalese-generator
 - 원저작자: equalo-official
 - 라이선스: MIT License
