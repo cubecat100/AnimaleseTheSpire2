@@ -1,0 +1,11 @@
+{
+  "id": "AnimaleseTheSpire2",
+  "name": "Animalese The Spire 2",
+  "author": "CubeCat",
+  "description": "A Slay the Spire 2 mod.",
+  "version": "0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
