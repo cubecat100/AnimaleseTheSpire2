@@ -2,7 +2,7 @@
 
 # English
 
-This is a DLL mod for `Slay the Spire 2` that replaces selected dialogue voices with Animalese-style audio.
+This is a mod for `Slay the Spire 2` that replaces selected dialogue voices with Animalese-style audio.
 
 ## Features
 
@@ -29,7 +29,7 @@ This is a DLL mod for `Slay the Spire 2` that replaces selected dialogue voices 
 
 # Korean
 
-`Slay the Spire 2`의 일부 대화 음성을 Animalese 스타일 음성으로 교체하는 DLL 모드입니다.
+`Slay the Spire 2`의 일부 대화 음성을 Animalese 스타일 음성으로 교체하는 모드입니다.
 
 ## 기능
 
